@@ -1,0 +1,12 @@
+.fila{
+    display: flex;
+    height: 500px;
+}
+.caja{
+    background-color: rgb(253, 0, 0)
+}
+.caja-especial{
+    display: flex;
+align-self:flex-end;
+background-color: blueviolet;
+}

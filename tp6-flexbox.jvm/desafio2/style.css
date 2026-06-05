@@ -1,0 +1,10 @@
+.contenedor {
+    display: flex;
+  flex-direction : column;
+  justify-content : flex-end;
+  gap : 10px;
+  align-items: center;
+}
+.caja-chica { height: 60px; }
+.caja-grande { height: 150px; }
+.caja-mediana{ height: 100px; }

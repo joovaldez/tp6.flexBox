@@ -1,0 +1,13 @@
+.secciones{
+   display: flex;
+  flex-direction: column;
+}
+.intro{
+order:1;
+}
+.info{
+order:2;
+}
+.destacado{
+    order:0;
+}

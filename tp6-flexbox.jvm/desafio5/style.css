@@ -1,0 +1,17 @@
+
+.sidebar{
+    display:flex;
+background-color: aqua;
+}
+.contenido{
+    display:flex;
+    background-color: aquamarine;
+    flex-grow: 1;
+}
+.layout{
+    display:flex;
+    width:200px;
+     height: 700px;
+    flex-direction: row;
+
+}
